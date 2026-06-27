@@ -1,0 +1,37 @@
+# ---- Build output -----------------------------------------------------
+build/
+out/
+bin/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+*.dylib
+
+# ---- Project runtime artifacts -----------------------------------------
+# Temporary chunk directories created during a download
+.chunks/
+.chunks_tmp/
+*.part
+
+# Benchmark / sample downloaded output files
+*.bin
+single_thread_output.*
+multi_thread_output.*
+
+# ---- IDE / editor ---------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*~
+
+# ---- OS junk ------------------------------------------------------------
+.DS_Store
+Thumbs.db
